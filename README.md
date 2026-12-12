@@ -45,16 +45,6 @@ FPV Drone mode adds inertia-based flight with world-down gravity and a swept box
 
 Ground Drone is a low-to-ground rover mode with terrain following, collision recovery, step-up traversal, and a small hop. Its clearance follows the collision-box size, and overlapping walkable ground is corrected to prevent sinking. It can climb walkable slopes and stairs while walls and ceilings remain blocking. Keyboard: W/S drive, A/D steer, mouse to look, Space to hop. Controller: left stick drives/steers, right stick looks, and the south face button hops. Drive speed, steering/look rate, and jump strength are adjustable. The mode toggle is session-only.
 
-## Build
-
-From this directory, build with the .NET Framework MSBuild installed with Windows:
-
-```powershell
-& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe" .\BetterFlyCamControls.csproj /p:Configuration=Release
-```
-
-The build writes `BetterFlyCamExtra.dll` to the parent `Mods` directory.
-
 ## License
 
 No open-source license is provided. All rights are reserved; contact the author for permission to use, modify, or redistribute this source.
