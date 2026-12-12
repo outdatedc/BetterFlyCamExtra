@@ -1,0 +1,8 @@
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+*.log
+MelonPreferences.cfg
+BetterFlyCamControls_FlightPath.csv
